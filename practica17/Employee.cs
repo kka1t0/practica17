@@ -31,7 +31,7 @@ namespace practica17
 
         public override string ToString()
         {
-            string experience = HireDate.HasValue ? GetYearsWorked().ToString() : "не указан";
+            string experience = HireDate == null ? "Не указан" : (DateTime.Now - HireDate).ToString();
             return $"{Name}, статус: {Status}, стаж: {experience}";
         }
     }
