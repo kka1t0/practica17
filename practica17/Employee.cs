@@ -35,4 +35,4 @@ namespace practica17
             return $"{Name}, статус: {Status}, стаж: {experience}";
         }
     }
-    }
+}
